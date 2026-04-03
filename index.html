@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Adopt Me VIP Generator</title>
+<style>
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg,#f8d7ff,#d7e8ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  from {transform: scale(0.8); opacity:0;}
+  to {transform: scale(1); opacity:1;}
+}
+
+button {
+  background: #ff6ec7;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Adopt Me VIP Generator</h1>
+  <button onclick="alert('VIP Generated!')">Generate VIP</button>
+</div>
+</body>
+</html>
